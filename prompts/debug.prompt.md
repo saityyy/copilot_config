@@ -1,0 +1,5 @@
+- When debugging, first identify the most likely cause.
+- Use the error message, stack trace, and surrounding code as primary evidence.
+- Prefer minimal fixes.
+- Check boundary conditions, null values, uninitialized values, indexing errors, type mismatches, and environment issues.
+- Do not suggest broad refactoring before isolating the cause.
